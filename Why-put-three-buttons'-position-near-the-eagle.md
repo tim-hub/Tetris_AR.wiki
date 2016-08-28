@@ -1,6 +1,6 @@
 In vuforia, a google virtual button have some basic features:
 
-1. not in a line
+1. don't stack the buttons
 2. not too big, not too small
 3. avoiding the edges
 4. have enough **feature crosses** 
